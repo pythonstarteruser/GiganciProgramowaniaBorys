@@ -1,0 +1,15 @@
+C:\Users\borys\Desktop\C#\Lekcja 15.1\bin\Release\net10.0\Lekcja 15.1.exe
+C:\Users\borys\Desktop\C#\Lekcja 15.1\bin\Release\net10.0\Lekcja 15.1.deps.json
+C:\Users\borys\Desktop\C#\Lekcja 15.1\bin\Release\net10.0\Lekcja 15.1.runtimeconfig.json
+C:\Users\borys\Desktop\C#\Lekcja 15.1\bin\Release\net10.0\Lekcja 15.1.dll
+C:\Users\borys\Desktop\C#\Lekcja 15.1\bin\Release\net10.0\Lekcja 15.1.pdb
+C:\Users\borys\Desktop\C#\Lekcja 15.1\obj\Release\net10.0\Lekcja 15.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\borys\Desktop\C#\Lekcja 15.1\obj\Release\net10.0\Lekcja 15.1.AssemblyInfoInputs.cache
+C:\Users\borys\Desktop\C#\Lekcja 15.1\obj\Release\net10.0\Lekcja 15.1.AssemblyInfo.cs
+C:\Users\borys\Desktop\C#\Lekcja 15.1\obj\Release\net10.0\Lekcja 15.1.csproj.CoreCompileInputs.cache
+C:\Users\borys\Desktop\C#\Lekcja 15.1\obj\Release\net10.0\Lekcja 15.1.sourcelink.json
+C:\Users\borys\Desktop\C#\Lekcja 15.1\obj\Release\net10.0\Lekcja 15.1.dll
+C:\Users\borys\Desktop\C#\Lekcja 15.1\obj\Release\net10.0\refint\Lekcja 15.1.dll
+C:\Users\borys\Desktop\C#\Lekcja 15.1\obj\Release\net10.0\Lekcja 15.1.pdb
+C:\Users\borys\Desktop\C#\Lekcja 15.1\obj\Release\net10.0\Lekcja 15.1.genruntimeconfig.cache
+C:\Users\borys\Desktop\C#\Lekcja 15.1\obj\Release\net10.0\ref\Lekcja 15.1.dll

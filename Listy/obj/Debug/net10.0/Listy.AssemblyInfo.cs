@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Listy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c227b3a63de6d148e326f32f579b28eba29ede60")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7feeb02ccb1d8207da1aa301c1b58826b61ed6c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Listy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Listy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
