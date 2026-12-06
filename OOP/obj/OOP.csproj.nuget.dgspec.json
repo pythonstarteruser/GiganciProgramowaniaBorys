@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\borys\\Desktop\\C#\\OOP\\OOP.csproj": {}
+    "C:\\Users\\borys\\Desktop\\C#\\OOp\\OOP.csproj": {}
   },
   "projects": {
-    "C:\\Users\\borys\\Desktop\\C#\\OOP\\OOP.csproj": {
+    "C:\\Users\\borys\\Desktop\\C#\\OOp\\OOP.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\borys\\Desktop\\C#\\OOP\\OOP.csproj",
+        "projectUniqueName": "C:\\Users\\borys\\Desktop\\C#\\OOp\\OOP.csproj",
         "projectName": "OOP",
-        "projectPath": "C:\\Users\\borys\\Desktop\\C#\\OOP\\OOP.csproj",
+        "projectPath": "C:\\Users\\borys\\Desktop\\C#\\OOp\\OOP.csproj",
         "packagesPath": "C:\\Users\\borys\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\borys\\Desktop\\C#\\OOP\\obj\\",
+        "outputPath": "C:\\Users\\borys\\Desktop\\C#\\OOp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\borys\\AppData\\Roaming\\NuGet\\NuGet.Config"

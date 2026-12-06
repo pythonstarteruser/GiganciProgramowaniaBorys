@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Odrabianie")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cfba404a6a891ad99b46ffa3a194ee855a278e48")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Odrabianie")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Odrabianie")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
